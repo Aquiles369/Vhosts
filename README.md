@@ -34,13 +34,26 @@
 
 <br><br>
 
-**✦ En esta sección encontrarás 29 informes reales sobre Vhosts y casos generales de bug bounty que leí, estudié y guardé en mi gestor personal de informes para bug bounty.**
+**✦ En esta sección encontrarás 14 informes reales sobre Vhosts y casos generales de bug bounty que leí, estudié y guardé en mi gestor personal de informes para bug bounty.**
 <br><br>
 
 
 ## ꧁ Lista de informes link directo ꧂
 ```yam
-https://freedium-mirror.cfd/https://medium.com/@melodicbook/web-services-soap-based-attack-vectors-a3a2672425ed
+https://hamidcyberr.medium.com/subdomain-vs-vhost-5c16e8acb7bd
+https://freedium-mirror.cfd/https://medium.com/@mrclimp/virtual-host-enumeration-a-comprehensive-walkthrough-73d92dd74c16
+https://msnrasel1.medium.com/vhost-discovery-for-bug-bounty-hunters-8ad2f1caa83d
+https://medium.com/r3d-buck3t/virtual-host-enumeration-for-uncovering-hidden-subdomains-e800625c2b8f
+https://medium.com/@Abdox11/from-misconfigured-virtual-host-routing-to-internal-source-code-disclosure-8ef3e7c86788
+https://medium.com/@hello.cybeague/unleashing-gobuster-advanced-recon-enumeration-for-professionals-9af46f16f3fa
+https://medium.com/@vivekbhatt2002/gobuster-enumeration-tools-1-d3c15e2009e5
+https://medium.com/@ayushlucky/ffuf-fuzz-webapp-faster-4efc1cc81b72
+https://medium.com/@tarpeg007/web-penetration-tester-web-fuzzing-assignment-skills-assessment-7645610261ee
+https://medium.com/@RaunakGupta1922/how-to-use-seclists-for-bug-bounty-what-to-use-when-to-use-and-exact-commands-fb25651ff03e
+https://coffsec.medium.com/top-10-web-directory-fuzzing-tools-every-red-teamer-must-know-ec1a033ac21d
+https://medium.com/@digistam/enumerating-b2cc23f8efb9
+https://freedium-mirror.cfd/https://hossamshady.medium.com/advanced-recon-methodology-part-2-66c85acc9d4a
+http://medium.com/@C0smicPrince/htb-analytics-by-ashbo3n-de9e510f7ff4
 ```
 <br>
 
